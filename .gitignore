@@ -1,32 +1,151 @@
-# If you prefer the allow list template instead of the deny list, see community template:
-# https://github.com/github/gitignore/blob/main/community/Golang/Go.AllowList.gitignore
-#
-# Binaries for programs and plugins
-*.exe
-*.exe~
-*.dll
-*.so
-*.dylib
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>stainbykindy</title>
 
-# Test binary, built with `go test -c`
-*.test
+<style>
+body {
+  margin: 0;
+  font-family: 'Helvetica Neue', sans-serif;
+  background: #f8f5f2;
+  color: #2c2c2c;
+}
 
-# Code coverage profiles and other test artifacts
-*.out
-coverage.*
-*.coverprofile
-profile.cov
+.container {
+  max-width: 420px;
+  margin: auto;
+  padding: 20px;
+}
 
-# Dependency directories (remove the comment below to include it)
-# vendor/
+.hero img {
+  width: 100%;
+  border-radius: 16px;
+}
 
-# Go workspace file
-go.work
-go.work.sum
+h1 {
+  text-align: center;
+  margin-top: 15px;
+}
 
-# env file
-.env
+.subtitle {
+  text-align: center;
+  font-size: 14px;
+  color: #777;
+  margin-bottom: 20px;
+}
 
-# Editor/IDE
-# .idea/
-# .vscode/
+.card {
+  background: white;
+  padding: 18px;
+  border-radius: 14px;
+  margin: 12px 0;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.05);
+}
+
+.btn {
+  display: block;
+  width: 100%;
+  padding: 14px;
+  margin: 10px 0;
+  border-radius: 10px;
+  background: black;
+  color: white;
+  text-align: center;
+  text-decoration: none;
+}
+
+.price {
+  display: flex;
+  justify-content: space-between;
+  margin: 6px 0;
+}
+
+.small {
+  font-size: 13px;
+  color: #666;
+}
+
+input, textarea {
+  width: 100%;
+  padding: 10px;
+  margin: 6px 0;
+  border-radius: 8px;
+  border: 1px solid #ddd;
+}
+
+button {
+  width: 100%;
+  padding: 14px;
+  border: none;
+  border-radius: 10px;
+  background: black;
+  color: white;
+}
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+<div class="hero">
+<img src="your-photo.jpg" alt="henna work">
+</div>
+
+<h1>stainbykindy</h1>
+<div class="subtitle">Philadelphia, PA</div>
+
+<div class="card">
+<p><strong>Assalamu Alaykum Sisters,</strong><br>
+My name is Kindy and I am a 17-year-old henna artist in Philadelphia, PA. I have been doing henna for about 3 years now. I want to continue to grow my business into something big with the help of you.</p>
+</div>
+
+<a class="btn" href="tel:2678240366">Call / Text</a>
+<a class="btn" href="https://instagram.com/stainbykindy">Instagram</a>
+
+<div class="card">
+<h3>Pricing</h3>
+<div class="price"><span>Finger Designs</span><span>$10</span></div>
+<div class="price"><span>One Hand (Wrist)</span><span>$15</span></div>
+<div class="price"><span>Two Hands (Wrist)</span><span>$30</span></div>
+<div class="price"><span>One Hand (Mid)</span><span>$20</span></div>
+<div class="price"><span>Two Hands (Mid)</span><span>$40</span></div>
+<div class="price"><span>One Hand (Elbow)</span><span>$25</span></div>
+<div class="price"><span>Two Hands (Elbow)</span><span>$50</span></div>
+<p class="small">+$5 for heavy designs</p>
+</div>
+
+<div class="card">
+<h3>Book Appointment</h3>
+
+<form name="booking" method="POST" data-netlify="true">
+<input type="hidden" name="form-name" value="booking">
+
+<input type="text" name="name" placeholder="Your Name" required>
+<input type="text" name="design" placeholder="What are you booking?" required>
+<input type="date" name="date" required>
+<textarea name="details" placeholder="Extra details"></textarea>
+
+<button type="submit">Submit Booking</button>
+</form>
+
+<p class="small">You’ll get a confirmation by text or email</p>
+
+</div>
+
+<div class="card">
+<h3>Policies</h3>
+<p class="small">
+$10 deposit required<br>
+10 min grace period<br>
+15+ mins = cancelled<br>
+Have your design ready<br>
+</p>
+</div>
+
+</div>
+
+</body>
+</html>
